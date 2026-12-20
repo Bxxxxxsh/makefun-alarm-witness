@@ -1,12 +1,13 @@
-"""The Funniest One-Line Text From Your Alarm Clock After the Fifth Snooze.
+"""One-line text from an alarm clock after the fifth snooze (139 of 140 characters).
 
-After the fifth snooze, the alarm clock stops being an alarm and becomes a witness.
+The clock gives up on waking anyone and becomes a witness for the meeting.
 """
 
 from pathlib import Path
 
 LINE = (
-    "Fifth snooze: I've stopped being your alarm and started being your witness - get up before I tell the meeting what you promised last night."
+    "Fifth snooze: I've stopped being your alarm and started being your "
+    "witness - get up before I tell the meeting what you promised last night."
 )
 
 
